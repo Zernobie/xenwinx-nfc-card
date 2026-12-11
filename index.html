@@ -11,7 +11,7 @@
       padding: 0;
       font-family: 'Segoe UI', sans-serif;
       /* Fallback background if video doesn't load */
-      background: url('https://cxvvicjtyhkynedezmag.supabase.co/storage/v1/object/public/logo/NFC%20Company%20background.png') no-repeat center center fixed;
+      background: url('assets/background.png') no-repeat center center fixed;
       background-size: cover;
       -webkit-background-size: cover;
       -moz-background-size: cover;
@@ -117,7 +117,7 @@
       height: 90px;
       top: 10%;
       left: -300px;
-      background-image: url('https://cxvvicjtyhkynedezmag.supabase.co/storage/v1/object/public/logo/Cloud%201.png');
+      background-image: url('assets/cloud-1.png');
       animation: cloudMove 45s linear infinite;
     }
 
@@ -127,7 +127,7 @@
       top: 45%;
       left: -400px;
       opacity: 0.6;
-      background-image: url('https://cxvvicjtyhkynedezmag.supabase.co/storage/v1/object/public/logo/Cloud%202.png');
+      background-image: url('assets/cloud-2.png');
       animation: cloudMove 70s linear infinite;
     }
 
@@ -137,7 +137,7 @@
       top: 75%;
       left: -250px;
       opacity: 0.5;
-      background-image: url('https://cxvvicjtyhkynedezmag.supabase.co/storage/v1/object/public/logo/Cloud%203.png');
+      background-image: url('assets/cloud-3.png');
       animation: cloudMove 55s linear infinite;
     }
 
@@ -163,35 +163,35 @@
     }
 
     .petals span:nth-child(8n+1) {
-      background-image: url('https://cxvvicjtyhkynedezmag.supabase.co/storage/v1/object/public/logo/Petal%201.png');
+      background-image: url('assets/petal-1.png');
     }
 
     .petals span:nth-child(8n+2) {
-      background-image: url('https://cxvvicjtyhkynedezmag.supabase.co/storage/v1/object/public/logo/Petal%202.png');
+      background-image: url('assets/petal-2.png');
     }
 
     .petals span:nth-child(8n+3) {
-      background-image: url('https://cxvvicjtyhkynedezmag.supabase.co/storage/v1/object/public/logo/Petal%203.png');
+      background-image: url('assets/petal-3.png');
     }
 
     .petals span:nth-child(8n+4) {
-      background-image: url('https://cxvvicjtyhkynedezmag.supabase.co/storage/v1/object/public/logo/Petal%204.png');
+      background-image: url('assets/petal-4.png');
     }
 
     .petals span:nth-child(8n+5) {
-      background-image: url('https://cxvvicjtyhkynedezmag.supabase.co/storage/v1/object/public/logo/Petal%201.png');
+      background-image: url('assets/petal-1.png');
     }
 
     .petals span:nth-child(8n+6) {
-      background-image: url('https://cxvvicjtyhkynedezmag.supabase.co/storage/v1/object/public/logo/Petal%202.png');
+      background-image: url('assets/petal-2.png');
     }
 
     .petals span:nth-child(8n+7) {
-      background-image: url('https://cxvvicjtyhkynedezmag.supabase.co/storage/v1/object/public/logo/Petal%203.png');
+      background-image: url('assets/petal-3.png');
     }
 
     .petals span:nth-child(8n+0) {
-      background-image: url('https://cxvvicjtyhkynedezmag.supabase.co/storage/v1/object/public/logo/Petal%204.png');
+      background-image: url('assets/petal-4.png');
     }
 
     .petals span:nth-child(1) {
@@ -270,7 +270,7 @@
                 object-fit: cover;
                 z-index: -1;
                 background: #0a0f1a;">
-    <source src="https://cxvvicjtyhkynedezmag.supabase.co/storage/v1/object/public/logo/Digital%20nfc%20video.mp4"
+    <source src="assets/nfc-video.mp4"
       type="video/mp4">
   </video>
 
@@ -333,7 +333,7 @@
     const emissive = new THREE.Color(0x111111);
 
     const frontTexture = new THREE.TextureLoader().load(
-      'https://cxvvicjtyhkynedezmag.supabase.co/storage/v1/object/public/logo/Digital%20Card%20Front.png'
+      'assets/card-front.png'
     );
     const frontMaterial = new THREE.MeshStandardMaterial({ map: frontTexture, side: THREE.FrontSide, emissive });
     const frontPlane = new THREE.Mesh(cardGeometry, frontMaterial);
@@ -341,7 +341,7 @@
     cardGroup.add(frontPlane);
 
     const backTexture = new THREE.TextureLoader().load(
-      'https://cxvvicjtyhkynedezmag.supabase.co/storage/v1/object/public/logo/Digital%20Card%20Back.png'
+      'assets/card-back.png'
     );
     const backMaterial = new THREE.MeshStandardMaterial({ map: backTexture, side: THREE.FrontSide, emissive });
     const backPlane = new THREE.Mesh(cardGeometry, backMaterial);
